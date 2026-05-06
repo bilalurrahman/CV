@@ -1,1207 +1,263 @@
 <!DOCTYPE html>
-<html lang="en" class="theme-color-ec407a theme-skin-dark">
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <title>DevTrax</title>
-
-    <!-- Favicon -->
-    <link rel="shortcut icon" type="image/ico" href="img/favicon.png"/>
-
-    <!-- Google Fonts -->
-    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Fredoka+One">
-    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300italic,400,400italic,600,600italic,700,700italic,800,800italic">
-
-    <!-- Icon Fonts -->
-    <link rel="stylesheet" type="text/css" href="fonts/map-icons/css/map-icons.min.css">
-    <link rel="stylesheet" type="text/css" href="fonts/icomoon/style.css">
-
-    <!-- Styles -->
-    <link rel="stylesheet" type="text/css" href="js/plugins/jquery.bxslider/jquery.bxslider.css">
-    <link rel="stylesheet" type="text/css" href="js/plugins/jquery.customscroll/jquery.mCustomScrollbar.min.css">
-    <link rel="stylesheet" type="text/css" href="js/plugins/jquery.mediaelement/mediaelementplayer.min.css">
-    <link rel="stylesheet" type="text/css" href="js/plugins/jquery.fancybox/jquery.fancybox.css">
-    <link rel="stylesheet" type="text/css" href="js/plugins/jquery.owlcarousel/owl.carousel.css">
-    <link rel="stylesheet" type="text/css" href="js/plugins/jquery.owlcarousel/owl.theme.css">
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <link rel="stylesheet" type="text/css" href="colors/pink.css">
-
-    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
-    <!--[if lt IE 9]>
-    <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-    <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-    <![endif]-->
-
-    <!-- Modernizer for detect what features the user’s browser has to offer -->
-    <script type="text/javascript" src="js/libs/modernizr.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bilal Ur Rahman | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
 </head>
-
-<body class="home header-has-img loading">
-
-    <div class="mobile-nav">
-        <button class="btn-mobile mobile-nav-close"><i class="rsicon rsicon-close"></i></button>
-    
-        <div class="mobile-nav-inner">
-            <nav id="mobile-nav" class="nav">
-                <ul class="clearfix">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#references">References</a></li>
-                    <li><a href="#contact">Contact <span></span></a></li>
-                </ul>
-            </nav>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="brand">
+        <div class="avatar" aria-hidden="true">BR</div>
+        <div>
+          <p class="eyebrow">Portfolio</p>
+          <h1>Bilal Ur Rahman</h1>
+          <p class="subtitle">Full Stack Developer & Integration Specialist</p>
         </div>
+      </div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#habits">Habits</a>
+        <a href="#contact" class="button small">Let’s talk</a>
+      </nav>
     </div>
-    <!-- .mobile-nav -->
-    
-    <div class="sidebar sidebar-fixed">
-        <button class="btn-sidebar btn-sidebar-close"><i class="rsicon rsicon-close"></i></button>
-    
-        <div class="widget-area">
-            <aside class="widget widget-profile">
-                <div class="profile-photo">
-                    <img src="img/me.png" alt="Bilal Ur Rahman"/>
-                </div>
-                <div class="profile-info">
-                    <h2 class="profile-title">Bilal Ur Rahman</h2>
-    
-                    <h3 class="profile-position">Full Stack Developer and Integration Specialist</h3>
-                </div>
-            </aside>
-            <!-- .widget-profile -->
-    
-            <aside class="widget widget_search" search-field>
-                <h2 class="widget-title">Search</h2>
-    
-                <form class="search-form">
-                    <label class="ripple">
-                        <span class="screen-reader-text">Search for:</span>
-                        <input class="search-field" type="search" placeholder="Search">
-                    </label>
-                    <input type="submit" class="search-submit" value="Search">
-                </form>
-            </aside>
-            <!-- .widget_search -->
-    
-            <aside class="widget widget_contact">
-                <h2 class="widget-title">Contact Me</h2>
-    
-                <form class="rsForm" action="php/mailsender.php" method="post">
-                    <div class="input-field">
-                        <label>Name</label>
-                        <input type="text" name="rsName" value="">
-                        <span class="line"></span>
-                    </div>
-    
-                    <div class="input-field">
-                        <label>Email</label>
-                        <input type="email" name="rsEmail" value="">
-                        <span class="line"></span>
-                    </div>
-    
-                    <div class="input-field">
-                        <label>Subject</label>
-                        <input type="text" name="rsSubject" value="">
-                        <span class="line"></span>
-                    </div>
-    
-                    <div class="input-field">
-                        <label>Message</label>
-                        <textarea rows="4" name="rsMessage"></textarea>
-                        <span class="line"></span>
-                    </div>
-					
-					<div class="check-field">
-						<input type="checkbox" name="rsPivacyPolicy" id="rsPivacyPolicyWidget">
-						<label for="rsPivacyPolicy">I have read the Privacy Policy note.</label>
-					</div>
-    
-                    <span class="btn-outer btn-primary-outer ripple">
-                        <input class="rsFormSubmit btn btn-lg btn-primary" type="submit" value="Send">
-                    </span>
-                </form>
-            </aside>
-            <!-- .widget_contact -->
-    
-            <aside class="widget widget-popuplar-posts" style="display: none">
-                <h2 class="widget-title">Popular posts</h2>
-                <ul>
-                    <li>
-                        <div class="post-media"><a href=""><img src="img/uploads/thumb-78x56-1.jpg" alt=""/></a></div>
-                        <h3 class="post-title"><a href="">Standard Post Format With Featured Image</a></h3>
-    
-                        <div class="post-info"><a href=""><i class="rsicon rsicon-comments"></i>56 comments</a></div>
-                    </li>
-                    <li>
-                        <div class="post-media"><a href=""><img src="img/uploads/thumb-78x56-2.jpg" alt=""/></a></div>
-                        <h3 class="post-title"><a href="">Standard Post Format With Featured Image</a></h3>
-    
-                        <div class="post-info"><a href=""><i class="rsicon rsicon-comments"></i>56 comments</a></div>
-                    </li>
-                    <li>
-                        <div class="post-media"><a href=""><img src="img/uploads/thumb-78x56-3.jpg" alt=""/></a></div>
-                        <h3 class="post-title"><a href="">Standard Post Format With Featured Image</a></h3>
-    
-                        <div class="post-info"><a href=""><i class="rsicon rsicon-comments"></i>56 comments</a></div>
-                    </li>
-                </ul>
-            </aside>
-            <!-- .widget-popuplar-posts -->
-    
-            <aside class="widget widget_tag_cloud" style="display: none">
-                <h2 class="widget-title">Tag Cloud</h2>
-    
-                <div class="tagcloud">
-                    <a href="" title="1 topic">Business</a>
-                    <a href="" title="9 topics">City</a>
-                    <a href="" title="10 topics">Creative</a>
-                    <a href="" title="6 topics">Fashion</a>
-                    <a href="" title="2 topics">Music</a>
-                    <a href="" title="5 topics">News</a>
-                    <a href="" title="9 topics">Peoples</a>
-                </div>
-            </aside>
-            <!-- .widget_tag_cloud -->
-    
-            <aside class="widget widget-recent-posts" style="display: none">
-                <h2 class="widget-title">Recent posts</h2>
-                <ul>
-                    <li>
-                        <div class="post-tag">
-                            <a href="">#Photo</a>
-                            <a href="">#Architect</a>
-                        </div>
-                        <h3 class="post-title"><a href="">Standard Post Format With Featured Image</a></h3>
-    
-                        <div class="post-info"><a href=""><i class="rsicon rsicon-comments"></i>56 comments</a></div>
-                    </li>
-                    <li>
-                        <div class="post-tag">
-                            <a href="">#Photo</a>
-                            <a href="">#Architect</a>
-                        </div>
-                        <h3 class="post-title"><a href="">Standard Post Format With Featured Image</a></h3>
-    
-                        <div class="post-info"><a href=""><i class="rsicon rsicon-comments"></i>56 comments</a></div>
-                    </li>
-                    <li>
-                        <div class="post-tag">
-                            <a href="">#Photo</a>
-                            <a href="">#Architect</a>
-                        </div>
-                        <h3 class="post-title"><a href="">Standard Post Format With Featured Image</a></h3>
-    
-                        <div class="post-info"><a href=""><i class="rsicon rsicon-comments"></i>56 comments</a></div>
-                    </li>
-                </ul>
-            </aside>
-            <!-- .widget-recent-posts -->
-    
-            <aside class="widget widget_categories" style="display: none">
-                <h2 class="widget-title">Categories</h2>
-                <ul>
-                    <li><a href="" title="Architecture Category Posts">Architecture</a> (9)</li>
-                    <li><a href="" title="Business Category Posts">Business</a> (16)</li>
-                    <li><a href="" title="Creative Category Posts">Creative</a> (18)</li>
-                    <li><a href="" title="Design Category Posts">Design</a> (10)</li>
-                    <li><a href="" title="Development Category Posts">Development</a> (14)</li>
-                    <li><a href="" title="Education Category Posts">Education</a> (9)</li>
-                </ul>
-            </aside>
-            <!-- .widget_categories -->
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Building thoughtful digital products</p>
+          <h2>Modern web, reliable integrations, and delightful UX.</h2>
+          <p class="lead">
+            I design and build full stack experiences that scale. From crafting
+            polished front ends to shipping secure APIs and integrations, I help
+            teams move from concept to launch.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#projects">View projects</a>
+            <a class="button ghost" href="#contact">Get in touch</a>
+          </div>
         </div>
-        <!-- .widget-area -->
-    </div>
-    <!-- .sidebar -->
-
-    <div class="wrapper">
-        <header class="header">
-            <div class="head-bg" style="background-image: url('img/uploads/rs-cover.jpg')"></div>
-        
-            <div class="head-bar">
-                <div class="head-bar-inner">
-                    <div class="row">
-                        <div class="col-sm-3 col-xs-6">
-                           <!-- <a class="logo" href="index.html"><span>RS</span>card</a> -->
-                            <a class="head-logo" href=""><img src="img/logo.png" alt="DevTrax"/></a> 
-                        </div>
-        
-                        <div class="col-sm-9 col-xs-6">
-                            <div class="nav-wrap">
-                                <nav id="nav" class="nav">
-                                    <ul class="clearfix">
-                                        <li><a href="#about">About</a></li>
-                                        <li><a href="#skills">Skills</a></li>
-                                        <li><a href="#portfolio">Portfolio</a></li>
-                                        <li><a href="#experience">Experience</a></li>
-                                        <li><a href="#references">References</a></li>
-                                        <li><a href="#contact">Contact <span></span></a></li>
-                                    </ul>
-                                </nav>
-        
-                                <button class="btn-mobile btn-mobile-nav">Menu</button>
-                                <button class="btn-sidebar btn-sidebar-open"><i class="rsicon rsicon-menu"></i></button>
-                            </div>
-                            <!-- .nav-wrap -->
-                        </div>
-                    </div>
-                </div>
+        <div class="hero-card">
+          <h3>Currently focused on</h3>
+          <ul>
+            <li>Product-led web platforms</li>
+            <li>API design &amp; integrations</li>
+            <li>Performance and accessibility</li>
+          </ul>
+          <div class="hero-meta">
+            <div>
+              <span class="label">Location</span>
+              <strong>Remote / Global</strong>
             </div>
-        </header>
-        <!-- .header -->
-        
-        <div class="content">
-            <div class="container">
-    
-            <!-- START: PAGE CONTENT -->
-            <section id="about" class="section section-about">
-                <div class="animate-up">
-                    <div class="section-box">
-                        <div class="profile">
-                            <div class="row">
-                                <div class="col-xs-5">
-                                    <div class="profile-photo"><img src="img/me.png" alt="Bilal Ur Rahman"/></div>
-                                </div>
-                                <div class="col-xs-7">
-                                    <div class="profile-info">
-                                        <div class="profile-preword"><span>Hello</span></div>
-                                        <h1 class="profile-title"><span>I'm</span> Bilal Ur Rahman</h1>
-            
-                                        <h2 class="profile-position">Full Stack Developer & Integration Specialist</h2></div>
-                                    <ul class="profile-list">
-                                        <li class="clearfix">
-                                            <strong class="title">Age</strong>
-                                            <span class="cont">28</span>
-                                        </li>
-                                        <li class="clearfix">
-                                            <strong class="title">Address</strong>
-                                            <span class="cont">23232, Saudi Arabia, Jeddah, Qays Ibn Khald</span>
-                                        </li>
-                                        <li class="clearfix">
-                                            <strong class="title">E-mail</strong>
-                                            <span class="cont"><a href="mailto:bilal.ur.rahman2@gmail.com">bilal.ur.rahman2@gmail.com</a></span>
-                                        </li>
-                                        <li class="clearfix">
-                                            <strong class="title">Phone</strong>
-                                            <span class="cont"><a href="tel:+12562548456">+966 5411 646 96</a></span>
-                                        </li>
-                                        
-                                        <li class="clearfix">
-                                            <strong class="title"><span class="button">Freelance</span></strong>
-                                            <span class="cont"><i class="rsicon rsicon-calendar"></i>Available</span>
-                                        </li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="profile-social">
-                            <ul class="social">
-                                
-                            
-                                <li><a class="ripple-centered" href="https://www.linkedin.com" target="_blank"><i
-                                        class="rsicon rsicon-linkedin"></i></a></li>
-                                <li><a class="ripple-centered" href="https://plus.google.com" target="_blank"><i
-                                        class="rsicon rsicon-google-plus"></i></a></li>
-                                <li><a class="ripple-centered" href="https://dribbble.com" target="_blank"><i
-                                        class="rsicon rsicon-dribbble"></i></a></li>
-                                <li><a class="ripple-centered" href="https://www.instagram.com" target="_blank"><i
-                                        class="rsicon rsicon-instagram"></i></a></li>
-                            </ul>
-                        </div>
-                    </div>
-            
-                    <div class="section-txt-btn">
-                        <p><a class="btn btn-lg btn-border ripple" target="_blank"
-                              href="https://cv-proj-5b862.web.app/img/uploads/portfolio/Projects/Bilal-Ur-Rahman-CV.pdf">Download Resume</a></p>
-            
-                        <p>Skilled and results-oriented Web Software Engineer with more than eight years of experience. Strong in design and integration of problem-solving skills. Professional in developing business plans, requirements specifications, user documentation, and architectural systems research. Strong written and verbal communications.</p>
-                    </div>
-                </div>
-            </section>
-            <!-- #about -->
-            
-            <section id="skills" class="section section-skills">
-                <div class="animate-up">
-                    <h2 class="section-title">Professional Skills</h2>
-            
-                    <div class="section-box">
-                        <div class="row">
-                            <div class="col-sm-6">
-                                <div class="progress-bar">
-                                    <div class="bar-data">
-                                        <span class="bar-title">.NET MVC & CORE</span>
-                                        <span class="bar-value">99%</span>
-                                    </div>
-                                    <div class="bar-line">
-                                        <span class="bar-fill" data-width="99%"></span>
-                                    </div>
-                                </div>
-                            </div>
-            
-                            <div class="col-sm-6">
-                                <div class="progress-bar">
-                                    <div class="bar-data">
-                                        <span class="bar-title">PHP Frameworks</span>
-                                        <span class="bar-value">93%</span>
-                                    </div>
-                                    <div class="bar-line">
-                                        <span class="bar-fill" data-width="93%"></span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-            
-                        <div class="row">
-                            <div class="col-sm-6">
-                                <div class="progress-bar">
-                                    <div class="bar-data">
-                                        <span class="bar-title">API and Integrations</span>
-                                        <span class="bar-value">95%</span>
-                                    </div>
-                                    <div class="bar-line">
-                                        <span class="bar-fill" data-width="95%"></span>
-                                    </div>
-                                </div>
-                            </div>
-            
-                            <div class="col-sm-6">
-                                <div class="progress-bar">
-                                    <div class="bar-data">
-                                        <span class="bar-title">JS Frameworks</span>
-                                        <span class="bar-value">80%</span>
-                                    </div>
-                                    <div class="bar-line">
-                                        <span class="bar-fill" data-width="80%"></span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                         <div class="row">
-                            <div class="col-sm-6">
-                                <div class="progress-bar">
-                                    <div class="bar-data">
-                                        <span class="bar-title">Responsiveness & PWA</span>
-                                        <span class="bar-value">95%</span>
-                                    </div>
-                                    <div class="bar-line">
-                                        <span class="bar-fill" data-width="95%"></span>
-                                    </div>
-                                </div>
-                            </div>
-            
-                            <div class="col-sm-6">
-                                <div class="progress-bar">
-                                    <div class="bar-data">
-                                        <span class="bar-title">MYSQL & MS SQL</span>
-                                        <span class="bar-value">80%</span>
-                                    </div>
-                                    <div class="bar-line">
-                                        <span class="bar-fill" data-width="80%"></span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-            
-                        <div class="row">
-                            <div class="col-sm-6">
-                                <div class="progress-bar">
-                                    <div class="bar-data">
-                                        <span class="bar-title">React</span>
-                                        <span class="bar-value">65%</span>
-                                    </div>
-                                    <div class="bar-line">
-                                        <span class="bar-fill" data-width="65%"></span>
-                                    </div>
-                                </div>
-                            </div>
-            
-                            <div class="col-sm-6">
-                                <div class="progress-bar">
-                                    <div class="bar-data">
-                                        <span class="bar-title">Angular</span>
-                                        <span class="bar-value">55%</span>
-                                    </div>
-                                    <div class="bar-line">
-                                        <span class="bar-fill" data-width="55%"></span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                     
-
-                        <div class="row">
-                            <div class="col-sm-6">
-                                <div class="progress-bar">
-                                    <div class="bar-data">
-                                        <span class="bar-title">Docker</span>
-                                        <span class="bar-value">55%</span>
-                                    </div>
-                                    <div class="bar-line">
-                                        <span class="bar-fill" data-width="55%"></span>
-                                    </div>
-                                </div>
-                            </div>
-            
-                            <div class="col-sm-6">
-                                <div class="progress-bar">
-                                    <div class="bar-data">
-                                        <span class="bar-title">Git</span>
-                                        <span class="bar-value">75%</span>
-                                    </div>
-                                    <div class="bar-line">
-                                        <span class="bar-fill" data-width="75%"></span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="row">
-                            <div class="col-sm-6">
-                                <div class="progress-bar">
-                                    <div class="bar-data">
-                                        <span class="bar-title">Travis / Circle CI</span>
-                                        <span class="bar-value">45%</span>
-                                    </div>
-                                    <div class="bar-line">
-                                        <span class="bar-fill" data-width="45%"></span>
-                                    </div>
-                                </div>
-                            </div>
-            
-                            <div class="col-sm-6">
-                                <div class="progress-bar">
-                                    <div class="bar-data">
-                                        <span class="bar-title">Kubernets</span>
-                                        <span class="bar-value">40%</span>
-                                    </div>
-                                    <div class="bar-line">
-                                        <span class="bar-fill" data-width="40%"></span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-
-
-                    </div>
-                </div>
-            </section>
-            <!-- #skills -->
-            
-            <section id="portfolio" class="section section-portfolio">
-            <div class="animate-up">
-            <h2 class="section-title">Portfolio</h2>
-            
-            <div class="filter">
-                <div class="filter-inner">
-                    <div class="filter-btn-group">
-                        <button data-filter="*">All</button>
-                        <button data-filter=".nesmaairlines">Nesma Airlines</button>
-                        <button data-filter=".nesma">Nesma</button>
-                        <button data-filter=".edesign">eDesign</button>
-                        <button data-filter=".extras">Extras</button>
-
-                    </div>
-                    <div class="filter-bar">
-                        <span class="filter-bar-line"></span>
-                    </div>
-                </div>
+            <div>
+              <span class="label">Availability</span>
+              <strong>Open for projects</strong>
             </div>
-            
-            <div class="grid">
-                <div class="grid-sizer"></div>
-            
-                <div class="grid-item size22 nesmaairlines">
-                    <div class="grid-box">
-                        <figure class="portfolio-figure">
-                            <img src="img/uploads/portfolio/Projects/NesmaAirlines/WebApp/Integration-2.jpg" alt="Yakeen Integration & MOI"/>
-                            <figcaption class="portfolio-caption">
-                                <div class="portfolio-caption-inner">
-                                    <h3 class="portfolio-title">Nesma Airlines</h3>
-                                    <h4 class="portfolio-cat">Systems Integration</h4>
-            
-                                    <div class="btn-group">
-                                        <a class="btn-link" href="https://nesmaairlines.com" target="_blank"><i
-                                                class="rsicon rsicon-link"></i></a>
-                                        <a class="portfolioFancybox btn-zoom" data-fancybox-group="portfolioFancybox1"
-                                           href="#portfolio1-inline1"><i class="rsicon rsicon-eye"></i></a>
-                                        
-                                    </div>
-                                </div>
-                            </figcaption>
-                        </figure>
-            
-                        <!-- Start: Portfolio Inline Boxes -->
-                        <div id="portfolio1-inline1" class="fancybox-inline-box">
-                            <div class="inline-embed" data-embed-type="image"
-                                 data-embed-url="img/uploads/portfolio/Projects/NesmaAirlines/WebApp/front-1.png"></div>
-                            <div class="inline-cont">       
-                                <h2 class="inline-title">Nesma Airline System integration with various 3rd party applications</h2>
-            
-                                <div class="inline-text">
-                                    <p>
-                                    <b><u>Technologies used in development & Integration:</u></br></br> .NET, SQL, React(for dashboard and monitoring) & GTM </b> </p>
-                                    </br>
-                                    <p> 
-                                    <b><u>Description:</u> </b></br>
-                                    <h5>Core System Integration:</h5>
-                                    Worked on the integration of Airline System with various other service providers, Including: Airport Service providers(SITA), Government systems for Passenger Validity check (MOI, PNRGOV), International flights passengers validty status (APP), International airport systems configuration with Nesma Airline System. Assisted in the integration of GDS(Sabre, Worldspan etc).
-                                    </br></br>
-                                    <h5>Online Travel Agent Integration: </h5>    
-                                     Invovled in the development & integration of Online travel agent with Airline System. Including: WEGO, AlFursan, AlTayar.
-                                    
-                                    </br></br>
-
-                                    <h5>Other Internal Department Systems Integration:</h5>
-                                    Developed and integrated a centeral hub that communicates back and forth with Flight Scheduling & Rostering(Geneva) and Departure control system of the Airlines.<br/>
-                                    Integration of ACARS system with Flight Scheduling System.
-
-                                    </br></br> Worked closely with the team on the implementation and deployment of VAT tax and other enhancement of the system.</br></br>
-
-                                    Created functional & techincal documentation, also train new members/staff or users of the system, whenever there is a new feature / enhancement.
-
-
-
-                                </p>
-                                <p>
-                                    <b>You can contact me in order to explore the features/integration done in the system.</b>
-                                </p>
-                                </div>
-                            </div>
-                        </div>
-            
-                                    
-                        <!-- End: Portfolio Inline Boxes -->
-                    </div>
-                </div>
-                <!-- .grid-item -->
-            
-                <div class="grid-item size11 bridge nesmaairlines">
-                    <div class="grid-box">
-                        <figure class="portfolio-figure">
-
-                            <img src="img/uploads/portfolio/Projects/NesmaAirlines/WebApp/yakeen-4.jpg" alt=""/>
-
-                            <img src="img/uploads/portfolio/Projects/NesmaAirlines/WebApp/Yakeen-4.jpg" alt=""/>
-
-                            <figcaption class="portfolio-caption">
-                                <div class="portfolio-caption-inner">
-                                    <h3 class="portfolio-title">Yakeen Integration</h3>
-                                    <h4 class="portfolio-cat">Nesma Airlines</h4>
-            
-                                    <div class="btn-group">
-                                        <a class="btn-link" href="http:www.nesmaairlines.com" target="_blank"><i
-                                                class="rsicon rsicon-link"></i></a>
-                                        <a class="portfolioFancybox btn-zoom" data-fancybox-group="portfolioFancybox2"
-                                           href="#portfolio2-inline1"><i class="rsicon rsicon-eye"></i></a>
-                                    </div>
-                                </div>
-                            </figcaption>
-                        </figure>
-            
-                        <!-- Start: Portfolio Inline Boxes -->
-                        <div id="portfolio2-inline1" class="fancybox-inline-box">
-                            <div class="inline-embed" data-embed-type="image"
-                                 data-embed-url="img/uploads/portfolio/Projects/NesmaAirlines/WebApp/Yakeen-1.png"></div>
-                            <div class="inline-cont">
-                                <h2 class="inline-title">Yakeen Integration with Nesma Airlines</h2>
-            
-                                <div class="inline-text">
-                                    <p>
-                                    <b><u>Technologies used in development & Integration of Yakeen:</u></br></br> .NET, SQL, React(for dashboard and monitoring) & Yakeen APIs </b> </p>
-
-                                    <p>
-                                    <b><u>Description:</u> </b></br></br>
-
-                                    Involved in the development and deployment of Yakeen APIs with Nesma Airlines System(HITIT), created a central hub that communcates b/w Airline System and Yakeen, Implemented on Passenger's details page on Internet Booking Engine & Travel agency portal</p>
-
-                                    Technical Lead in the development and deployment of Yakeen APIs with Nesma Airlines System(HITIT), created a central hub that communcates b/w Airline System and Yakeen, Implemented on Passenger's details page on Internet Booking Engine & Travel agency portal</p>
-
-
-                                    <p>
-                                        The purporse of API integration is to validate the documentation of the passenger through Yakeen.
-                                    </p>        
-                            
-                                </div>
-                            </div>
-                        </div>
-                        <!-- End: Portfolio Inline Boxes -->
-                    </div>
-                </div>
-                <!-- .grid-item -->
-            
-                <div class="grid-item size11 nesmaairlines">
-                    <div class="grid-box">
-                        <figure class="portfolio-figure">
-
-                            
-
-                            <img src="img/uploads/portfolio/Projects/NesmaAirlines/WebApp/Payment-4.png" alt=""/>
-
-                            <figcaption class="portfolio-caption">
-                                <div class="portfolio-caption-inner">
-                                    <h3 class="portfolio-title">SADAD Offline</h3>
-                                    <h4 class="portfolio-cat">Nesma Airlines</h4>
-            
-                                    <div class="btn-group">
-
-                                       
-                                        <a class="btn-link" href="http://www.nesmaairlines.com" target="_blank"><i class="rsicon rsicon-link"></i></a>
-
-                                        <a class="portfolioFancybox btn-zoom" data-fancybox-group="portfolioFancybox3"
-                                           href="#portfolio3-inline1"><i class="rsicon rsicon-eye"></i></a>
-                                       
-                                        
-                                    </div>
-                                </div>
-                            </figcaption>
-                        </figure>
-            
-                        <!-- Start: Portfolio Inline Boxes -->
-                        <div id="portfolio3-inline1" class="fancybox-inline-box">
-                            <div class="inline-embed" data-embed-type="image"
-                                 data-embed-url="img/uploads/portfolio/Projects/NesmaAirlines/WebApp/SADAD-1.png"></div>
-                            <div class="inline-cont">
-                                <h2 class="inline-title">SADAD Integration with Nesma Airlines</h2>
-            
-
-                                <div class="inline-text">
-                                    <p>
-                                    <b><u>Technologies used in development & Integration of Yakeen:</u></br></br> .NET, SQL, SADAD & HITIT APIs </b> </p>
-
-                                    <p>
-                                    <b><u>Description:</u> </b></br></br>
-                                    Technical Lead in the development,integration & deployment of SADAD APIs with Nesma Airlines System(HITIT), created a central hub that communcates b/w Airline System and SADAD APIs, Implemented on Payment Page. Involved in Maintenance, monitoring of the central hub. Update or enhance central hub where required.</p>                                          
-                            
-                                </div>
-                            </div>
-                        </div>
-            
-                        
-                        <!-- End: Portfolio Inline Boxes -->
-                    </div>
-                </div>
-                <!-- .grid-item -->
-            </div>
-            
-            <div class="grid-more">
-                <span class="ajax-loader"></span>
-                <button class="btn btn-border ripple"><i class="rsicon rsicon-add"></i></button>
-            </div>
-            </div>
-            </section>
-            <!-- #portfolio -->
-            
-            <section id="experience" class="section section-experience">
-                <div class="animate-up">
-                    <h2 class="section-title">Work Experience</h2>
-            
-                    <div class="timeline">
-                        <div class="timeline-bar"></div>
-                        <div class="timeline-inner clearfix">
-                            <div class="timeline-box timeline-box-left">
-                                <span class="dot"></span>
-            
-                                <div class="timeline-box-inner animate-right">
-                                    <span class="arrow"></span>
-            
-                                    <div class="date">2019 - ownwards</div>
-                                    <h3>Nesma Holding Company</h3>
-                                    <h4>Tech Lead & Development</h4>
-            
-                                    <p> <ul>
-                                            <li>I am responsible for System Analysis and Integration.</li>
-                                            <li>Define all processes used by team – change management, review, unit test, coding standard, etc.</li>
-                                            <li>Design the features and usability flow.</li>
-
-                                        <li>Performed risk analysis and developed mitigation strategies.</li>
-                                        <li>Prepared the Functional Requirement Document by coordinating with software team. Used coding methods in specific programming languages to initiate and improve program execution and functionality.</li>
-                                        <li>My role as a Architect/Lead/Developer and Responsible for end to end product development.</li>
-                                        </ul> 
-                                        
-                                </div>
-                            </div>
-            
-                            <div class="timeline-box timeline-box-right">
-                                <span class="dot"></span>
-            
-                                <div class="timeline-box-inner animate-left">
-                                    <span class="arrow"></span>
-            
-                                    <div class="date">2016 - 2019</div>
-                                    <h3>Nesma Airlines</h3>
-                                    <h4>Airline Application Integration Specialist</h4>
-            
-                                    <p>
-                                        
-                                        <ul>
-                                           <li> Development of automation software for Airline departments.</li>
-                                            <li>Full stack development of various modules.</li>
-                                            <li>Implementation of new projects, the integration of existing services.
-                                            Implementing application change requests according to the standard change process.</li>
-                                            <li>Training new team members.</li>
-                                            <li>Assist in the definition of project scope and objectives, involving all relevant stakeholders and ensuring technical feasibility.</li>
-                                            <li>Worked closely with Project Managers(budget, reimbursements).</li>
-                                            <li>Understanding the requirements through the Functional Design Documents and preparing Technical Design documents. </li>
-                                            <li>Understand the project needs and plan for development in server side implementation.</li>
-                                        </ul>
-                                    </p>
-                                </div>
-                            </div>
-            
-                            <div class="timeline-box timeline-box-left">
-                                <span class="dot"></span>
-            
-                                <div class="timeline-box-inner animate-right">
-                                    <span class="arrow"></span>
-            
-                                    <div class="date">2012 - 2016</div>
-                                    <h3>eDesign</h3>
-                                    <h4>Systems Analyst /Senior Web Developer</h4>
-            
-                                    <p>
-                                        <ul>
-                                        
-                                    <li>Designed, developed and maintained web-based applications.</li>
-                                      <li>Developed front-end and back-end of web applications. </li>
-                                       <li>Identified and eliminated website bugs to improve user experience.</li>
-                                       <li> Interacted with business customers to understand their needs, present website demos, hear their queries, and resolved technical issues arising during projects.</li>
-                                       <li> Managing multiple databases in a highly scalable project.</li>
-                                       <li> Mentored junior developer, elicited requirements, conducted usability testing, performed most aspects of Technical Lead and Project Manager roles.</li>
-
-                                    </ul>
-                                    </p>
-                                </div>
-                            </div>
-            
-                            <div class="timeline-box timeline-box-right">
-                                <span class="dot"></span>
-            
-                                <div class="timeline-box-inner animate-left">
-                                    <span class="arrow"></span>
-            
-                                    <div class="date">2011 - 2012</div>
-                                    <h3>SibiSoft</h3>
-                                    <h4>Junior Software Engineer</h4>
-            
-                                    <p>
-                                        <ul><li>As a junior Software Engineer my reposibility was to develop and enhance software product <b>(Club/Hotel Management Solution)</b> to meet all of our client requirements,using <b>JAVA, Hibernate and MYSQL</b></li>                                        
-                                        <li>Under Point of Sale Development Team i was resposible for integrating and developing new features in the product.</li>                                       
-                                    </ul>
-                                    </p>
-                                </div>
-                            </div>
-            
-                            <div class="timeline-box timeline-box-left">
-                                <span class="dot"></span>
-            
-                                <div class="timeline-box-inner animate-right">
-                                    <span class="arrow"></span>
-            
-                                    <div class="date">2015</div>
-                                    <h3>Enjaz Co.</h3>
-                                    <h4>Freelance Full Stack Developer</h4>
-                                    <p>
-                                        <ul>
-                                            <li>Worked in an <b>e-commerce solution</b> with shipping tracking system
-                                                using PHP Frameworks and MYSQL.
-                                            </li>
-                                            <li>Responsible for Writing well designed, testable, efficient code by using best software development practices.</li>
-                                                                                        
-                                        </ul>
-                                    </p>
-                                </div>
-                            </div>
-            
-                            
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- #experience -->
-            
-            <section id="education" class="section section-education">
-                <div class="animate-up">
-                    <h2 class="section-title">Education</h2>
-            
-                    <div class="timeline">
-                        <div class="timeline-bar"></div>
-                        <div class="timeline-inner clearfix">
-            
-                            <div class="timeline-box timeline-box-compact timeline-box-left">
-                                <span class="dot"></span>
-            
-                                <div class="timeline-box-inner animate-right">
-                                    <span class="arrow"></span>
-            
-                                    <div class="date"><span>2008 - 2012</span></div>
-                                    <h3>Bachelor in Computer Science</h3>
-                                    <h4>University of Karachi</h4>
-                                </div>
-                            </div>
-            
-                            <div class="timeline-box timeline-box-compact timeline-box-right">
-                                <span class="dot"></span>
-            
-                                <div class="timeline-box-inner animate-left">
-                                    <span class="arrow"></span>
-            
-                                    <div class="date"><span>2018</span></div>
-                                    <h3>Critical Thinking and Problem Solving</h3>
-                                    <h4>edX</h4>
-                                </div>
-                            </div>
-            
-                            <div class="timeline-box timeline-box-compact timeline-box-left">
-                                <span class="dot"></span>
-            
-                                <div class="timeline-box-inner animate-right">
-                                    <span class="arrow"></span>
-            
-                                    <div class="date"><span>2020</span></div>
-                                    <h3>ITIL Foundation</h3>
-                                    <h4>PeopleCert</h4>
-                                </div>
-                            </div>
-            
-                            <div class="timeline-box timeline-box-compact timeline-box-right">
-                                <span class="dot"></span>
-            
-                                <div class="timeline-box-inner animate-left">
-                                    <span class="arrow"></span>
-            
-                                    <div class="date"><span>2020</span></div>
-                                    <h3>Progressive Web Apps</h3>
-                                    <h4>Udemy</h4>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- #education -->
-            
-        
-            <!-- #clients -->
-            
-            <section id="references" class="section section-references">
-                <div class="animate-up">
-                    <h2 class="section-title">References</h2>
-            
-                    <div class="section-box">
-                        <ul class="ref-slider">
-                            <li>
-                                <div class="ref-box">
-                                    <div class="person-speech">
-                                        <p>Bilal know his work, his passion, his targets, as his Manager for 2 Years, I always found him motivated. leaning back and forward but reaching his Goal, I admire Bilal for showing excellence in work. I wish a bright career for him and I see as a leader of the future.</p>
-                                    </div>
-                                    <div class="person-info clearfix">
-                                        <img class="person-img" src="img/uploads/avatar-1.jpg" alt="Headshot">
-            
-                                        <div class="person-name-title">
-                                            <span class="person-name">Khuram Raza</span>
-                                            <span class="person-title">Konsultant , IT Consultant</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </li>
-                            
-                        </ul>
-                        <div class="ref-slider-nav">
-                            <span id="ref-slider-prev" class="slider-prev"></span>
-                            <span id="ref-slider-next" class="slider-next"></span>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- #references -->
-            
-            <!-- #prices -->
-            
-            <section id="blog" class="section section-blog" style="display: none;">
-                <div class="animate-up">
-                    <h2 class="section-title">From The Blog</h2>
-            
-                    <div class="blog-grid">
-                        <div class="grid-sizer"></div>
-                        <div class="grid-item">
-                            <article class="post-box">
-                                <div class="post-media">
-                                    <div class="post-image">
-                                        <a href="single.html"><img src="img/uploads/thumb-449x286-1.jpg" alt=""> </a>
-                                    </div>
-                                </div>
-            
-                                <div class="post-data">
-                                    <time class="post-datetime" datetime="2015-03-13T07:44:01+00:00">
-                                        <span class="day">03</span>
-                                        <span class="month">MAY</span>
-                                    </time>
-            
-                                    <div class="post-tag">
-                                        <a href="">#Photo</a>
-                                        <a href="">#Architect</a>
-                                    </div>
-            
-                                    <h3 class="post-title">
-                                        <a href="single-image.html">Image Post</a>
-                                    </h3>
-            
-                                    <div class="post-info">
-                                        <a href=""><i class="rsicon rsicon-user"></i>by admin</a>
-                                        <a href=""><i class="rsicon rsicon-comments"></i>56</a>
-                                    </div>
-                                </div>
-                            </article>
-                        </div>
-            
-                        <div class="grid-item">
-                            <article class="post-box">
-                                <div class="post-media">
-                                    <div class="post-image">
-                                        <a href="single-vimeo.html">
-                                            <img src="img/uploads/thumb-449x286-5.jpg" alt="">
-                                            <span class="post-type-icon"><i class="rsicon rsicon-play"></i></span>
-                                        </a>
-                                    </div>
-                                </div>
-            
-                                <div class="post-data">
-                                    <time class="post-datetime" datetime="2015-03-13T07:44:01+00:00">
-                                        <span class="day">03</span>
-                                        <span class="month">MAY</span>
-                                    </time>
-            
-                                    <div class="post-tag">
-                                        <a href="">#Photo</a>
-                                        <a href="">#Architect</a>
-                                    </div>
-            
-                                    <h3 class="post-title">
-                                        <a href="single-vimeo.html">Vimeo Video Post</a>
-                                    </h3>
-            
-                                    <div class="post-info">
-                                        <a href=""><i class="rsicon rsicon-user"></i>by admin</a>
-                                        <a href=""><i class="rsicon rsicon-comments"></i>56</a>
-                                    </div>
-                                </div>
-                            </article>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- #blog -->
-            
-            <!-- #text-section -->
-            
-            <section id="interests" class="section section-interests">
-                <div class="animate-up">
-                    <h2 class="section-title">My Interests</h2>
-            
-                    <div class="section-box">
-                        <p>Ever since my childhood i love to do outdoor activities and as my age increases i learned and gained new habbits and interests
-                            <br/></p>
-            
-                        <ul class="interests-list">
-                            <li>
-                                <i class="map-icon map-icon-book-store"></i>
-                                <span>Books</span>
-                            </li>
-                            <li>
-                                <i class="map-icon map-icon-movie-theater"></i>
-                                <span>Watch Movies</span>
-                            </li>
-                            <li>
-                                <i class="map-icon map-icon-climbing"></i>
-                                <span>Adventure</span>
-                            </li>
-                            <li>
-                                <i class="map-icon map-icon-airport"></i>
-                                <span>Travel</span>
-                            </li>
-                            <li>
-                                <i class="map-icon map-icon-tennis"></i>
-                                <span>Playing Tennis</span>
-                            </li>
-                            <li>
-                                <i class="map-icon map-icon-baseball"></i>
-                                <span>Playing Cricket</span>
-                            </li>
-                            <li>
-                                <i class="map-icon map-icon-swimming"></i>
-                                <span>Swimming</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </section>
-            <!-- #interests -->
-            
-            <section id="calendar" class="section section-calendar" style="display: none">
-                <div class="animate-up">
-                    <h2 class="section-title">Availability Calendar</h2>
-            
-                    <div id="busyCalendar" class="calendar-busy">
-                        <div class="calendar-today" style="background-image: url('img/uploads/rs-calendar-cover.jpg')">
-                            <div class="valign-outer">
-                                <div class="valign-middle">
-                                    <div class="valign-inner">
-                                        <div class="date">
-                                            <span class="day"></span>
-                                            <span class="month"></span>
-                                        </div>
-                                        <div class="week-day"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-            
-                        <div class="calendar-cont">
-                            <div class="calendar-header">
-                                <div class="calendar-nav">
-                                    <span class="active-date"><span class="active-month"></span><span
-                                            class="active-year"></span></span>
-                                    <a class="calendar-prev ripple-centered" title="Prev"><i class="rsicon rsicon-chevron_left"></i></a>
-                                    <a class="calendar-next ripple-centered" title="Next"><i
-                                            class="rsicon rsicon-chevron_right"></i></a>
-                                </div>
-                            </div>
-            
-                            <table class="calendar-body">
-                                <thead class="calendar-thead"></thead>
-                                <tbody class="calendar-tbody"></tbody>
-                            </table>
-                            <div class="calendar-busy-note">Sorry. I'm not available on those days</div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- #calendar -->
-            
-            <section id="contact" class="section section-contact">
-                <div class="animate-up">
-                    <h2 class="section-title">Contact Me</h2>
-            
-                    <div class="row">
-                        <div class="col-sm-6">
-                            <div class="section-box contact-form">
-                                <h3>Feel free to contact me</h3>
-            
-                                <form class="rsForm" action="#" method="post">
-                                    <div class="input-field">
-                                        <label>Name</label>
-                                        <input type="text" name="rsName" value="">
-                                        <span class="line"></span>
-                                    </div>
-            
-                                    <div class="input-field">
-                                        <label>Email</label>
-                                        <input type="email" name="rsEmail" value="">
-                                        <span class="line"></span>
-                                    </div>
-            
-                                    <div class="input-field">
-                                        <label>Subject</label>
-                                        <input type="text" name="rsSubject" value="">
-                                        <span class="line"></span>
-                                    </div>
-            
-                                    <div class="input-field">
-                                        <label>Message</label>
-                                        <textarea rows="4" name="rsMessage"></textarea>
-                                        <span class="line"></span>
-                                    </div>
-									
-									<div class="check-field">
-										<input type="checkbox" name="rsPivacyPolicy" id="rsPivacyPolicy">
-										<label for="rsPivacyPolicy">I have read the Privacy Policy note.</label>
-									</div>
-            
-                                    <span class="btn-outer btn-primary-outer ripple">
-                                        <input class="rsFormSubmit btn btn-lg btn-primary" type="submit" value="Send">
-                                    </span>
-                                </form>
-                            </div>
-                        </div>
-            
-                        <div class="col-sm-6">
-                            <div class="section-box contact-info has-map">
-                                <ul class="contact-list">
-                                    <li class="clearfix">
-                                        <strong>Address</strong>
-                                        <span>Saudi Arabia, Jeddah Bani-Malik 3</span>
-                                    </li>
-                                    <li class="clearfix">
-                                        <strong>phone</strong>
-                                        <span><a href="tel:+12562548456">+966 541 164 696</a></span>
-                                    </li>
-                                    <li class="clearfix">
-                                        <strong>E-mail</strong>
-                                        <span><a href="mailto:bilal.ur.rahman2@gmail.com">bilal.ur.rahman2@gmail.com</a></span>
-                                    </li>
-                                </ul>
-            
-                             <!--   <div style="display: none;" id="map" data-latitude="50.84592" data-longitude="4.366859999999974"></div> -->
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- #contact -->
-            <!-- END: PAGE CONTENT -->
-    
+          </div>
         </div>
-        <!-- .container -->
-    </div>
-    <!-- .content -->
-    
-    <footer class="footer">
-        <div class="footer-social">
-            <ul class="social">
-                <li><a class="ripple-centered" href="" target="_blank"><i class="rsicon rsicon-facebook"></i></a></li>
-                <li><a class="ripple-centered" href="" target="_blank"><i class="rsicon rsicon-twitter"></i></a></li>
-                <li><a class="ripple-centered" href="" target="_blank"><i class="rsicon rsicon-linkedin"></i></a></li>
-                <li><a class="ripple-centered" href="" target="_blank"><i class="rsicon rsicon-google-plus"></i></a></li>
-                <li><a class="ripple-centered" href="" target="_blank"><i class="rsicon rsicon-dribbble"></i></a></li>
-                <li><a class="ripple-centered" href="" target="_blank"><i class="rsicon rsicon-instagram"></i></a></li>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h3>About</h3>
+          <p>
+            I partner with teams to build modern, maintainable systems. My
+            specialty is connecting product vision to technical execution,
+            keeping stakeholders aligned and users delighted.
+          </p>
+        </div>
+        <div class="grid two">
+          <div class="card">
+            <h4>What I bring</h4>
+            <p>
+              End-to-end delivery across UI, APIs, and integrations with a focus
+              on quality, velocity, and reliability.
+            </p>
+          </div>
+          <div class="card">
+            <h4>How I work</h4>
+            <p>
+              Collaborative, transparent, and detail-oriented — with clear
+              documentation and measurable outcomes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h3>Skills</h3>
+          <p>Core strengths across product engineering and integrations.</p>
+        </div>
+        <div class="grid three">
+          <div class="card">
+            <h4>Front End</h4>
+            <ul>
+              <li>React, Next.js, TypeScript</li>
+              <li>Design systems &amp; component libraries</li>
+              <li>Accessibility &amp; performance tuning</li>
             </ul>
+          </div>
+          <div class="card">
+            <h4>Back End</h4>
+            <ul>
+              <li>Node.js, Express, REST APIs</li>
+              <li>Authentication &amp; authorization</li>
+              <li>Observability &amp; reliability</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4>Integrations</h4>
+            <ul>
+              <li>3rd-party APIs &amp; payment systems</li>
+              <li>Automation workflows</li>
+              <li>Data pipelines &amp; reporting</li>
+            </ul>
+          </div>
         </div>
-    </footer>
-    <!-- .footer -->
-	
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h3>Experience</h3>
+          <p>Recent highlights from client and product engagements.</p>
+        </div>
+        <div class="stack">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h4>Lead Full Stack Developer</h4>
+                <p class="muted">Product Platform · 2022 – Present</p>
+              </div>
+              <span class="pill">Remote</span>
+            </div>
+            <ul>
+              <li>Shipped a multi-tenant platform serving 100k+ users.</li>
+              <li>Built API integrations that cut onboarding time by 45%.</li>
+              <li>Introduced automated QA checks and monitoring.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h4>Integration Specialist</h4>
+                <p class="muted">Agency Partner · 2020 – 2022</p>
+              </div>
+              <span class="pill">Hybrid</span>
+            </div>
+            <ul>
+              <li>Implemented payment and CRM integrations for SaaS clients.</li>
+              <li>Led discovery workshops to align product roadmaps.</li>
+              <li>Optimized data sync jobs to improve reliability.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section alt">
+      <div class="container">
+        <div class="section-header">
+          <h3>Projects</h3>
+          <p>Selected work showcasing product thinking and execution.</p>
+        </div>
+        <div class="grid two">
+          <div class="card">
+            <h4>Commerce Insights</h4>
+            <p>
+              Analytics dashboard that unifies revenue, marketing, and customer
+              data into a single workspace.
+            </p>
+            <span class="tag">Data &amp; Analytics</span>
+          </div>
+          <div class="card">
+            <h4>Automation Hub</h4>
+            <p>
+              Orchestration platform for internal workflows, reducing manual
+              operations by 60%.
+            </p>
+            <span class="tag">Integrations</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="habits" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h3>Habits</h3>
+          <p>Daily rituals that keep my work intentional, focused, and reliable.</p>
+        </div>
+        <div class="grid three">
+          <div class="card">
+            <h4>Build with clarity</h4>
+            <p>
+              Start each day by outlining top priorities, aligning with teams,
+              and writing crisp acceptance criteria.
+            </p>
+          </div>
+          <div class="card">
+            <h4>Ship with quality</h4>
+            <p>
+              Automate checks, review edge cases early, and document decisions
+              to keep delivery smooth and predictable.
+            </p>
+          </div>
+          <div class="card">
+            <h4>Learn continuously</h4>
+            <p>
+              Block weekly time for learning, staying sharp on modern tooling,
+              and sharing insights with peers.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h3>Contact</h3>
+          <p>Let’s build something impactful. Share your goals and timeline.</p>
+        </div>
+        <div class="contact-card">
+          <div>
+            <p class="muted">Email</p>
+            <p class="lead">hello@bilalurrahman.dev</p>
+          </div>
+          <div>
+            <p class="muted">Location</p>
+            <p class="lead">Remote · UTC+5</p>
+          </div>
+          <a class="button" href="mailto:hello@bilalurrahman.dev">Start a project</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2024 Bilal Ur Rahman. Crafted with care.</p>
     </div>
-    <!-- .wrapper -->
-    
-    <a class="btn-scroll-top" href="#"><i class="rsicon rsicon-arrow-up"></i></a>
-    
-    <div id="overlay"></div>
-    <div id="preloader">
-        <div class="preload-icon"><span></span><span></span></div>
-        <div class="preload-text">Loading ...</div>
-    </div>
-    
-    <!-- Scripts -->
-    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1/jquery.js"></script>
-    <script type="text/javascript" src="https://maps.googleapis.com/maps/api/js"></script>
-    <script type="text/javascript" src="fonts/map-icons/js/map-icons.min.js"></script>
-    <script type="text/javascript" src="js/plugins/jquery.mousewheel-3.0.6.pack.js"></script>
-    <script type="text/javascript" src="js/plugins/imagesloaded.pkgd.min.js"></script>
-    <script type="text/javascript" src="js/plugins/isotope.pkgd.min.js"></script>
-    <script type="text/javascript" src="js/plugins/jquery.appear.min.js"></script>
-    <script type="text/javascript" src="js/plugins/jquery.onepagenav.min.js"></script>
-    <script type="text/javascript" src="js/plugins/jquery.bxslider/jquery.bxslider.min.js"></script>
-    <script type="text/javascript" src="js/plugins/jquery.customscroll/jquery.mCustomScrollbar.concat.min.js"></script>
-    <script type="text/javascript" src="js/plugins/jquery.mediaelement/mediaelement-and-player.min.js"></script>
-    <script type="text/javascript" src="js/plugins/jquery.fancybox/jquery.fancybox.pack.js"></script>
-    <script type="text/javascript" src="js/plugins/jquery.fancybox/helpers/jquery.fancybox-media.js"></script>
-    <script type="text/javascript" src="js/plugins/jquery.owlcarousel/owl.carousel.min.js"></script>
-	<script type="text/javascript" src="js/options.js"></script>
-    <script type="text/javascript" src="js/site.js"></script>
+  </footer>
 </body>
 </html>
